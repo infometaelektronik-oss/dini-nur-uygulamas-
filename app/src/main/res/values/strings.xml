@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nur</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_prayers">Vakitler</string>
+    <string name="nav_quran">Kuran</string>
+    <string name="nav_worship">İbadet</string>
+    <string name="nav_tools">Araçlar</string>
+    <string name="settings_title">Ayarlar</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Nur",
+  "description": "Kapsamlı, çevrimdışı çalışabilen Türkçe İslami yardımcı uygulama: namaz vakitleri, kıble pusulası, Kuran-ı Kerim, hatim, kaza, oruç, zikirmatik, Esmaül Hüsna ve namaz rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

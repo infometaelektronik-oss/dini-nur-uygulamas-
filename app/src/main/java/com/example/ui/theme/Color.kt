@@ -1,0 +1,50 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Theme — Warm Ivory & Deep Emerald
+val LightBackground = Color(0xFFF7F5F0)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFEBE7DD)
+val LightPrimary = Color(0xFF0F4C3A)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFD2ECE2)
+val LightOnPrimaryContainer = Color(0xFF06291E)
+val LightSecondary = Color(0xFFB08114)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFF6E7BE)
+val LightOnSecondaryContainer = Color(0xFF3A2800)
+val LightTertiary = Color(0xFF1E3A5F)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightOnBackground = Color(0xFF1A1C1A)
+val LightOnSurface = Color(0xFF1A1C1A)
+val LightOnSurfaceVariant = Color(0xFF535B56)
+val LightOutline = Color(0xFFD0CCC0)
+
+// Dark Theme — Deep Navy-Emerald Night
+val DarkBackground = Color(0xFF0A1419)
+val DarkSurface = Color(0xFF122128)
+val DarkSurfaceVariant = Color(0xFF1A2F38)
+val DarkPrimary = Color(0xFF4EC29E)
+val DarkOnPrimary = Color(0xFF03281D)
+val DarkPrimaryContainer = Color(0xFF0F4C3A)
+val DarkOnPrimaryContainer = Color(0xFFBDF2DF)
+val DarkSecondary = Color(0xFFE6C15A)
+val DarkOnSecondary = Color(0xFF2D2000)
+val DarkSecondaryContainer = Color(0xFF47370A)
+val DarkOnSecondaryContainer = Color(0xFFFBE5A6)
+val DarkTertiary = Color(0xFF7FAAD8)
+val DarkOnTertiary = Color(0xFF082038)
+val DarkOnBackground = Color(0xFFECEAE3)
+val DarkOnSurface = Color(0xFFECEAE3)
+val DarkOnSurfaceVariant = Color(0xFFA8B6B0)
+val DarkOutline = Color(0xFF2B424C)
+
+// Semantic Tokens
+val QiblaAlignedGreen = Color(0xFF1B8A5A)
+val QiblaAlignedGreenDark = Color(0xFF23A46B)
+val NavyGradientStart = Color(0xFF0A192F)
+val EmeraldGradientEnd = Color(0xFF0B4F3A)
+val GoldAccent = Color(0xFFE6C15A)
+val WarningAmber = Color(0xFFD97706)
+val ErrorRed = Color(0xFFBA1A1A)
